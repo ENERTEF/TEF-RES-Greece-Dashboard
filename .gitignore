@@ -156,4 +156,4 @@ cython_debug/
 *.pt
 *.pth
 
-# data/*
+data/*
