@@ -13,7 +13,7 @@ pip install -r requirements.txt
 
 ## Data preparation
 
-- The PPC data (folders "HPP", "PV", "Wind") are expected to be found under `data/PPC/` directory. They need to be copied from project's sharepoint
+- The PPC data (folders "HPP", "PV", "Wind") are expected to be found under `data/PPC/` directory. They need to be obtained from the project data source.
 
 execute:
 ```bash

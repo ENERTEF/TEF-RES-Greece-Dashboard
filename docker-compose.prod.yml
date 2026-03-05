@@ -25,7 +25,3 @@ services:
       start_period: 40s
     networks:
       - nginx-proxy-manager_default
-
-networks:
-  nginx-proxy-manager_default:
-    external: true
